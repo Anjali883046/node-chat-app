@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chat App</title>
+</head>
+<body>
+
+<h2>Real-Time Chat</h2>
+
+<input id="username" placeholder="Username">
+
+<input id="message" placeholder="Message">
+
+<button onclick="sendMessage()">
+Send
+</button>
+
+<ul id="messages"></ul>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
